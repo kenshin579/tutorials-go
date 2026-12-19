@@ -8,10 +8,6 @@ Keycloak을 이용한 로그인/로그아웃 샘플 페이지 프로젝트입니
 keycloak/
 ├── backend/          # Go + Echo 백엔드 서버
 ├── frontend/         # React + TypeScript 프론트엔드
-├── docs/            # 프로젝트 문서
-│   ├── prd.md       # 프로젝트 요구사항 문서
-│   ├── implementation.md  # 구현 가이드
-│   └── todo.md      # 작업 목록
 └── README.md        # 실행 가이드 (이 파일)
 ```
 
@@ -290,12 +286,6 @@ sequenceDiagram
 - ⚠️ **최소 보안**: 학습 목적으로 CSRF/PKCE 보호 제거
 - ⚠️ **Public Client**: 간단한 구현 (학습/개발용)
 - ⚠️ **프로덕션 사용 금지**: 실제 서비스에서는 추가 보안 조치 필요
-
-## 참고 문서
-
-- [PRD 문서](docs/prd.md) - 프로젝트 요구사항
-- [구현 가이드](docs/implementation.md) - 상세 구현 내용
-- [작업 목록](docs/todo.md) - 개발 진행 상황
 
 ## 라이선스
 
