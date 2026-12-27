@@ -1,0 +1,17 @@
+name: Claude Review
+
+# kenshin579/actions 의 공용 워크플로가 PR 을 읽고 critical 문제만 코드 줄에 댓글로 단다. 나머지는 요약 코멘트에 접어 둔다.
+# PR 이 열릴 때 한 번, critical 이 나왔으면 다음 push 때 한 번 더 리뷰한다. critical 이 있어도 check 는 실패하지 않는다.
+on:
+  pull_request:
+    types: [opened, reopened, ready_for_review, synchronize]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  review:
+    uses: kenshin579/actions/.github/workflows/claude-review.yml@main
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
